@@ -387,12 +387,14 @@ This repository contains leetcode problems that i haved solved my self on leetco
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0547-number-of-provinces](https://github.com/LokeshGopal2104/leetcode_problems/tree/main/0547-number-of-provinces/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/LokeshGopal2104/leetcode_problems/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0279-perfect-squares](https://github.com/LokeshGopal2104/leetcode_problems/tree/main/0279-perfect-squares/) | Medium |
 | [0322-coin-change](https://github.com/LokeshGopal2104/leetcode_problems/tree/main/0322-coin-change/) | Medium |
+| [0547-number-of-provinces](https://github.com/LokeshGopal2104/leetcode_problems/tree/main/0547-number-of-provinces/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/LokeshGopal2104/leetcode_problems/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
@@ -493,4 +495,12 @@ This repository contains leetcode problems that i haved solved my self on leetco
 | [1148-article-views-i](https://github.com/LokeshGopal2104/leetcode_problems/tree/main/1148-article-views-i/) | Easy |
 | [1683-invalid-tweets](https://github.com/LokeshGopal2104/leetcode_problems/tree/main/1683-invalid-tweets/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/LokeshGopal2104/leetcode_problems/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0547-number-of-provinces](https://github.com/LokeshGopal2104/leetcode_problems/tree/main/0547-number-of-provinces/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0547-number-of-provinces](https://github.com/LokeshGopal2104/leetcode_problems/tree/main/0547-number-of-provinces/) | Medium |
 <!---LeetCode Topics End-->
